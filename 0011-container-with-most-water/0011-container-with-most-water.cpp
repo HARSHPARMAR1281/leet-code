@@ -1,6 +1,19 @@
 class Solution {
 public:
     int maxArea(vector<int>& height) {
+
+        
+        // for(int i = 0; i< height.size(); i++){
+        //     for(int j = i ; j< height.size(); j++){
+        //         int area ;
+        //         if(height[i] < height[j] ) area = height[i] * abs(i-j);
+        //         else area = height[j] * abs(i-j);
+                
+        //         ans = max(area, ans);
+                
+        //     }
+        // }
+
         int ans = 0;
         
         int l = 0;
@@ -18,16 +31,6 @@ public:
 
 
 
-        // for(int i = 0; i< height.size(); i++){
-        //     for(int j = i ; j< height.size(); j++){
-        //         int area ;
-        //         if(height[i] < height[j] ) area = height[i] * abs(i-j);
-        //         else area = height[j] * abs(i-j);
-                
-        //         ans = max(area, ans);
-                
-        //     }
-        // }
         return ans;
     }
 };
