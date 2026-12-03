@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0027-remove-element) |
+| [0036-valid-sudoku](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0036-valid-sudoku) |
 | [0046-permutations](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0046-permutations) |
 | [0073-set-matrix-zeroes](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0074-search-a-2d-matrix) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0036-valid-sudoku) |
 | [0073-set-matrix-zeroes](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0074-search-a-2d-matrix) |
 | [1020-number-of-enclaves](https://github.com/HARSHPARMAR1281/leet-code/tree/master/1020-number-of-enclaves) |
@@ -204,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0013-roman-to-integer) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0036-valid-sudoku](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0036-valid-sudoku) |
 | [0073-set-matrix-zeroes](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0141-linked-list-cycle) |
 | [0347-top-k-frequent-elements](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0347-top-k-frequent-elements) |
