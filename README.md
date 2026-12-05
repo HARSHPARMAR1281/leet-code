@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0027-remove-element) |
 | [0036-valid-sudoku](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0036-valid-sudoku) |
+| [0045-jump-game-ii](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0046-permutations) |
 | [0073-set-matrix-zeroes](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0074-search-a-2d-matrix) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0022-generate-parentheses) |
+| [0045-jump-game-ii](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0045-jump-game-ii) |
 | [0062-unique-paths](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0070-climbing-stairs) |
 | [0115-distinct-subsequences](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0115-distinct-subsequences) |
@@ -414,6 +416,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0045-jump-game-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Graph Coloring
