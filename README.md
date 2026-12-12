@@ -141,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0072-edit-distance](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0115-distinct-subsequences) |
 | [0151-reverse-words-in-a-string](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0151-reverse-words-in-a-string) |
 | [0433-minimum-genetic-mutation](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0433-minimum-genetic-mutation) |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0115-distinct-subsequences) |
 | [0120-triangle](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0121-best-time-to-buy-and-sell-stock) |
