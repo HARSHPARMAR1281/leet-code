@@ -4,7 +4,7 @@ public:
     int dp[501][501];
 
     int solve(int i, int j, string &s, string &t) {
-        // Base cases
+    
         if (i == s.size())
             return t.size() - j;
 
@@ -14,18 +14,13 @@ public:
         if (dp[i][j] != -1)
             return dp[i][j];
 
-        // If characters match
         if (s[i] == t[j]) {
             return dp[i][j] = solve(i + 1, j + 1, s, t);
         }
 
-        // Insert
+       
         int insertOp = solve(i, j + 1, s, t);
-
-        // Delete
         int deleteOp = solve(i + 1, j, s, t);
-
-        // Replace
         int replaceOp = solve(i + 1, j + 1, s, t);
 
         return dp[i][j] = 1 + min({
