@@ -48,7 +48,6 @@ public:
         }
         
         cables = cables - cables_used;
-        
         if(cables >= total_grps - 1) return total_grps - 1;
         else return -1;
     }
