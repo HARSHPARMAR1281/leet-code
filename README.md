@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0328-odd-even-linked-list](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0328-odd-even-linked-list) |
 | [0355-design-twitter](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0355-design-twitter) |
 | [0876-middle-of-the-linked-list](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0876-middle-of-the-linked-list) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/HARSHPARMAR1281/leet-code/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Two Pointers
 |  |
 | ------- |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0234-palindrome-linked-list) |
 | [0295-find-median-from-data-stream](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0295-find-median-from-data-stream) |
 | [0876-middle-of-the-linked-list](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0876-middle-of-the-linked-list) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/HARSHPARMAR1281/leet-code/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Divide and Conquer
 |  |
 | ------- |
