@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0002-add-two-numbers) |
+| [0010-regular-expression-matching](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0010-regular-expression-matching) |
 | [0021-merge-two-sorted-lists](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0024-swap-nodes-in-pairs) |
 | [0206-reverse-linked-list](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0206-reverse-linked-list) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0005-longest-palindromic-substring) |
+| [0010-regular-expression-matching](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0010-regular-expression-matching) |
 | [0012-integer-to-roman](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0013-roman-to-integer) |
 | [0022-generate-parentheses](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0022-generate-parentheses) |
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0005-longest-palindromic-substring) |
+| [0010-regular-expression-matching](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0022-generate-parentheses) |
 | [0045-jump-game-ii](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/HARSHPARMAR1281/leet-code/tree/master/0055-jump-game) |
