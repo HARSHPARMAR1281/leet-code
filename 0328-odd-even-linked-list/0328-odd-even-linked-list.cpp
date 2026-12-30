@@ -11,26 +11,23 @@
 class Solution {
 public:
     ListNode* oddEvenList(ListNode* head) {
-        if( head == NULL||head->next == NULL) return head;
-        ListNode * temp = head,  *ptr  =  head;
-        ListNode * ist = temp->next;
+        if (!head || !head->next)
+            return head;
 
-        int count = 1;
-        while(ptr->next != NULL){
-            ptr = ptr->next;
-            count++;
+        ListNode* odd = head;
+        ListNode* even = head->next;
+        ListNode* evenh = even;
+        while (even && even->next) {
+            odd->next = even->next;
+            odd = odd->next;
+            even->next = odd->next;
+            even = even->next;
         }
-        int n = count;
-        count = count /2;
-        while(count-- && n>2){
-                temp->next = ist ->next;
-                ist->next = NULL;
-                ptr->next = ist;
-                ptr = ptr->next;
-                temp = temp->next;
-                ist = temp->next;
+        odd->next = evenh;
 
-            }
+
+
+
         return head;
     }
 };
